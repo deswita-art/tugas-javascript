@@ -1,0 +1,347 @@
+<body>
+<script>
+
+     {/* TUGAS PRAKTIKUM 
+DASAR
+1.  */}
+{/* let n = 5;
+
+for (let i = 1; i <= n; i++) {
+    console.log(i);
+} */}
+
+{/* 2. */}
+{/* let batasAwal = 3;
+let batasAkhir = 8;
+
+for (let i = batasAwal; i <= batasAkhir; i++) {
+    console.log(i);
+} */}
+
+{/* 3. */}
+{/* let batasAwal = 1;
+let batasAkhir = 10;
+
+for (let i = batasAwal; i <= batasAkhir; i++) {
+    if (i % 2 != 0) {
+        console.log(i);
+    }
+} */}
+
+{/* 4 */}
+{/* let batasAwal = 1;
+let batasAkhir = 30;
+
+for (let i = batasAwal; i <= batasAkhir; i++) {
+    if (i % 5 == 0) {
+        console.log(i);
+    }
+} */}
+
+{/* MENENGAH */}
+
+{/* 1 */}
+{/* let batasAwal = 1;
+let batasAkhir = 10;
+let jumlah = 0;
+
+for (let i = batasAwal; i <= batasAkhir; i++) {
+    if (i % 2 != 0) {
+        jumlah++;
+    }
+}
+
+console.log("Banyak bilangan ganjil: " + jumlah); */}
+
+{/* 2 */}
+{/* MENGGUNAKAN FOR */}
+{/* let batasAwal = 1;
+let batasAkhir = 10;
+let jumlah = 0;
+let i = batasAwal;
+
+while (i <= batasAkhir) {
+    if (i % 2 != 0) {
+        jumlah++;
+    }
+    i++;
+}
+
+console.log("Banyak bilangan ganjil: " + jumlah); */}
+
+{/*  MENGGUNAKAN WHILE */}
+{/* let batasAwal = 1;
+let batasAkhir = 10;
+let jumlah = 0;
+let i = batasAwal;
+
+while (i <= batasAkhir) {
+    if (i % 2 != 0) {
+        jumlah = jumlah + i;
+    }
+    i++;
+}
+
+console.log("Jumlah deret ganjil: " + jumlah); */}
+
+{/* MENGGUNAKAN DO WHILE */}
+{/* let batasAwal = 1;
+let batasAkhir = 10;
+let jumlah = 0;
+let i = batasAwal;
+
+do {
+    if (i % 2 != 0) {
+        jumlah = jumlah + i;
+    }
+    i++;
+} while (i <= batasAkhir);
+
+console.log("Jumlah deret ganjil: " + jumlah); */}
+
+{/* 3 */}
+{/* MENGGUNAKAN FOR */}
+{/* let n = 5;
+let total = 0;
+
+for (let i = 1; i <= n; i++) {
+    let angka = Number(prompt("Masukkan angka ke-" + i));
+    total = total + angka;
+}
+
+let rataRata = total / n;
+
+console.log("Rata-rata: " + rataRata); */}
+
+{/* MENGGUNAKAN WHILE */}
+{/* let n = 5;
+let total = 0;
+let i = 1;
+
+while (i <= n) {
+    let angka = Number(prompt("Masukkan angka ke-" + i));
+    total = total + angka;
+    i++;
+}
+
+let rataRata = total / n;
+
+console.log("Rata-rata: " + rataRata); */}
+
+{/* MENGGUNAKAN DO WHILE */}
+{/* let n = 5;
+let total = 0;
+let i = 1;
+
+do {
+    let angka = Number(prompt("Masukkan angka ke-" + i));
+    total = total + angka;
+    i++;
+} while (i <= n);
+
+let rataRata = total / n;
+
+console.log("Rata-rata: " + rataRata); */}
+
+{/* 4 */}
+{/* let pilihan;
+
+do {
+    console.log("MENU UTAMA");
+    console.log("[1] Luas Segitiga");
+    console.log("[2] Luas Persegi Panjang");
+    console.log("[3] Exit");
+
+    pilihan = Number(prompt("Masukkan pilihan:"));
+
+    if (pilihan == 1) {
+        let alas = Number(prompt("Masukkan alas:"));
+        let tinggi = Number(prompt("Masukkan tinggi:"));
+
+        let luas = 0.5 * alas * tinggi;
+
+        console.log("Luas Segitiga: " + luas);
+
+    } else if (pilihan == 2) {
+        let panjang = Number(prompt("Masukkan panjang:"));
+        let lebar = Number(prompt("Masukkan lebar:"));
+
+        let luas = panjang * lebar;
+
+        console.log("Luas Persegi Panjang: " + luas);
+
+    } else if (pilihan == 3) {
+        console.log("Program Berhenti");
+
+    } else {
+        console.log("Pilihan tidak valid");
+    }
+
+} while (pilihan != 3); */}
+
+{/* MAHIR */}
+
+{/* 1 */}
+{/* let n = 5;
+let hasil = 1;
+
+for (let i = 1; i <= n; i++) {
+    hasil = hasil * i;
+}
+
+console.log(n + "! = " + hasil); */}
+
+{/* 2 */}
+{/* let n = 5;
+let hasil = 1;
+let teks = "";
+
+for (let i = n; i >= 1; i--) {
+    hasil = hasil * i;
+
+    teks = teks + i;
+
+    if (i > 1) {
+        teks = teks + "*";
+    }
+}
+
+console.log(n + "!=" + teks + "=" + hasil); */}
+
+{/* 3 */}
+{/* let n = 10;
+let a = 0;
+let b = 1;
+
+for (let i = 1; i <= n; i++) {
+    console.log(a);
+
+    let berikutnya = a + b;
+
+    a = b;
+    b = berikutnya;
+} */}
+
+{/* 4 */}
+{/* let n = 10;
+let a = 0;
+let b = 1;
+
+for (let i = 1; i <= n; i++) {
+    console.log(a);
+
+    let berikutnya = a + b;
+
+    a = b;
+    b = berikutnya;
+} */}
+
+{/* 5 */}
+{/* let suaraRumana = 0;
+let suaraMuhidin = 0;
+
+let pilihan;
+
+let usernameBenar = "admin";
+let passwordBenar = "12345";
+
+do {
+    console.log("KANDIDAT KETUA KELAS");
+    console.log("[1] Rumana");
+    console.log("[2] Muhidin");
+    console.log("[3] Cetak Rekap");
+
+    pilihan = Number(prompt("Masukkan pilihan:"));
+
+    if (pilihan == 1) {
+        suaraRumana++;
+        console.log("Suara berhasil diberikan kepada Rumana");
+
+    } else if (pilihan == 2) {
+        suaraMuhidin++;
+        console.log("Suara berhasil diberikan kepada Muhidin");
+
+    } else if (pilihan == 3) {
+        let username = prompt("Username:");
+        let password = prompt("Password:");
+
+        if (username == usernameBenar &&
+            password == passwordBenar) {
+
+            console.log("HASIL REKAP SUARA");
+            console.log("Rumana: " + suaraRumana);
+            console.log("Muhidin: " + suaraMuhidin);
+
+        } else {
+            console.log("Username atau password salah");
+        }
+
+    } else {
+        console.log("Pilihan tidak valid");
+    }
+
+} while (pilihan != 3); */}
+
+{/* 6 */}
+{/*. Pola segitiga bintang  */}
+{/* let n = 4;
+
+for (let i = 1; i <= n; i++) {
+    let pola = "";
+
+    for (let j = 1; j <= i; j++) {
+        pola = pola + "* ";
+    }
+
+    console.log(pola);
+} */}
+
+
+{/* POLA ANGKA 0 DAN BINTANG*/}
+{/* let n = 4;
+
+for (let i = 1; i <= n; i++) {
+    let pola = "";
+
+    for (let j = 1; j < i; j++) {
+        pola = pola + "0 ";
+    }
+
+    pola = pola + "*";
+
+    console.log(pola);
+} */}
+
+//  POLA BINTANG BERBENTUK X
+{/* let n = 4;
+
+for (let i = 1; i <= n; i++) {
+    let pola = "";
+
+    for (let j = 1; j < i; j++) {
+        pola = pola + "0 ";
+    }
+
+    pola = pola + "*";
+
+    console.log(pola);
+} */}
+
+
+{/* Pola angka 0 dan bintang bertingkat */}
+{/* let n = 3;
+
+for (let i = 1; i <= 3; i++) {
+    let pola = "";
+
+    for (let j = 1; j <= n + 2 - i; j++) {
+        pola = pola + "0";
+    }
+
+    for (let j = 1; j <= (2 * i - 1); j++) {
+        pola = pola + "*";
+    }
+
+    console.log(pola);
+} */}
+
